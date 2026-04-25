@@ -1,0 +1,21 @@
+sku_id;category;price;cogs;orders_week;cancels_week;returns_week;avg_delivery_days;stock;ad_cost_per_order
+SKU001;Gel polish;690;260;120;9;0;2.4;160;55
+SKU002;Gel polish;590;240;80;14;5;3.1;70;48
+SKU003;Gel polish;890;320;65;6;4;2.1;40;60
+SKU004;Base coat;750;290;55;4;3;2.6;30;50
+SKU005;Base coat;990;360;40;3;2;2.8;22;70
+SKU006;Top coat;640;250;95;8;7;3.6;110;52
+SKU007;Top coat;720;270;70;5;3;3.3;45;58
+SKU008;Primer;450;150;150;18;7;2.2;200;35
+SKU009;Primer;520;170;90;7;3;2.9;80;40
+SKU010;Nail prep;480;160;130;12;6;2.7;140;38
+SKU011;PolyGel;1290;520;35;2;1;3.9;18;95
+SKU012;PolyGel;1490;610;25;5;1;4.2;10;110
+SKU013;Builder gel;1190;470;45;4;2;3.4;35;85
+SKU014;Builder gel;990;420;60;6;3;3.0;55;75
+SKU015;Tips;390;110;160;10;4;2.0;260;25
+SKU016;Tips;450;130;110;9;3;2.5;120;30
+SKU017;Lamp;3490;2100;12;1;0;4.8;9;180
+SKU018;Lamp;2990;1850;18;3;0;4.5;8;160
+SKU019;Cuticle oil;320;95;140;6;8;2.3;150;20
+SKU020;Cuticle oil;290;90;170;9;11;2.1;190;18
